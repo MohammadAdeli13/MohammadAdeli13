@@ -1,21 +1,16 @@
-<!-- Header Banner -->
+<!-- Local Animated Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Mohammad%20Adeli&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20Quantum%20Computing%20Researcher&descAlignY=62&descSize=16" width="100%" />
+  <img src="./banner.svg" alt="Mohammad Adeli Banner" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Scalable+Systems+with+.NET+%26+PostgreSQL;Researching+Quantum+Cloud+Orchestration+%26+DRL;Full-Stack+Developer+%7C+React+%2B+TypeScript+%2B+Python" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Building+Scalable+Systems+with+.NET+%26+PostgreSQL;Researching+Quantum+Cloud+Orchestration+%26+DRL;Full-Stack+Dev+%7C+React+%2B+TypeScript+%2B+Python" alt="Typing SVG" />
 </p>
 
-<!-- Social Badges -->
+<!-- Social Badges (No stray underline) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammadadeli13" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mohammad.adeli.acc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/mohammadadeli13" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:mohammad.adeli.acc@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -25,12 +20,36 @@
 ```csharp
 public class MohammadAdeli
 {
-    public string Role => "Software Engineer & M.Sc. Researcher";
-    public string[] FocusAreas => new[]
+    public string Role => "Software Engineer & Researcher";
+
+    public string[] Focus => new[]
     {
-        "Backend Architecture (.NET / PostgreSQL)",
-        "Full-Stack Web & Telegram Mini Apps",
-        "Quantum Computing & Deep Reinforcement Learning"
+        ".NET Backend & PostgreSQL",
+        "Telegram Mini Apps & Full-Stack",
+        "Quantum Computing & DRL"
     };
-    public string CurrentStatus => "Building scalable systems & shipping clean code";
+
+    public string Status => "Shipping clean, scalable code";
 }
+```
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,ts,react,postgres,docker,cloudflare,linux,git&perline=5" alt="Tech Stack" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohammadAdeli13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadAdeli13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MohammadAdeli13&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
