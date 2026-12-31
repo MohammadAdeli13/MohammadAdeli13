@@ -78,29 +78,30 @@ def build_svg(user):
     bar_segments = []
     legend_items = []
     if total_bytes > 0:
-        curr_x = 490.0
+        curr_x = 456.0
         for idx, (name, size) in enumerate(top_langs):
             pct = (size / total_bytes) * 100
-            seg_w = (size / total_bytes) * 380.0
+            seg_w = (size / total_bytes) * 358.0
             color = lang_colors[name]
             bar_segments.append(
-                f'<rect x="{curr_x:.2f}" y="80" width="{seg_w:.2f}" height="12" fill="{color}" />'
+                f'<rect x="{curr_x:.2f}" y="86" width="{seg_w:.2f}" height="16" fill="{color}" />'
             )
             curr_x += seg_w
 
             col = idx % 2
             row = idx // 2
-            lx = 490 + col * 195
-            ly = 122 + row * 28
-            safe_name = html.escape(name)
+            lx = 456 + col * 188
+            ly = 142 + row * 44
+            display_name = name if len(name) <= 11 else f"{name[:10]}…"
+            safe_name = html.escape(display_name)
             legend_items.append(
-                f'<circle cx="{lx + 6}" cy="{ly - 4}" r="5" fill="{color}" />'
-                f'<text x="{lx + 18}" y="{ly}" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">{safe_name}</text>'
-                f'<text x="{lx + 175}" y="{ly}" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">{pct:.1f}%</text>'
+                f'<circle cx="{lx + 6}" cy="{ly - 5}" r="6" fill="{color}" />'
+                f'<text x="{lx + 20}" y="{ly}" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="17" font-weight="500">{safe_name}</text>'
+                f'<text x="{lx + 170}" y="{ly}" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">{pct:.1f}%</text>'
             )
     else:
         legend_items.append(
-            '<text x="490" y="130" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">No language data available</text>'
+            '<text x="456" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">No language data available</text>'
         )
 
     rows = [
@@ -112,17 +113,17 @@ def build_svg(user):
 
     stat_rows_svg = []
     for i, (label, value) in enumerate(rows):
-        y = 88 + i * 32
+        y = 102 + i * 44
         stat_rows_svg.append(
-            f'<text x="32" y="{y}" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="14">{label}</text>'
-            f'<text x="408" y="{y}" text-anchor="end" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">{value}</text>'
+            f'<text x="26" y="{y}" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', sans-serif" font-size="19">{label}</text>'
+            f'<text x="384" y="{y}" text-anchor="end" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">{value}</text>'
         )
         if i < len(rows) - 1:
             stat_rows_svg.append(
-                f'<line x1="32" y1="{y + 11}" x2="408" y2="{y + 11}" stroke="#1e293b" stroke-width="1" />'
+                f'<line x1="26" y1="{y + 15}" x2="384" y2="{y + 15}" stroke="#1e293b" stroke-width="1" />'
             )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 266" width="840" height="266">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b1120" />
@@ -133,21 +134,21 @@ def build_svg(user):
       <stop offset="100%" stop-color="#818cf8" />
     </linearGradient>
     <clipPath id="barClip">
-      <rect x="490" y="80" width="380" height="12" rx="6" ry="6" />
+      <rect x="456" y="86" width="358" height="16" rx="8" ry="8" />
     </clipPath>
   </defs>
 
   <!-- Left Card: GitHub Overview -->
-  <rect x="0.5" y="0.5" width="439" height="214" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-opacity="0.7" />
-  <text x="32" y="42" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">GitHub Overview</text>
-  <rect x="32" y="52" width="54" height="3" rx="1.5" fill="url(#accent)" />
+  <rect x="0.5" y="0.5" width="409" height="265" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-opacity="0.7" />
+  <text x="26" y="46" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="700">GitHub Overview</text>
+  <rect x="26" y="58" width="68" height="4" rx="2" fill="url(#accent)" />
   {''.join(stat_rows_svg)}
 
   <!-- Right Card: Top Languages -->
-  <rect x="460.5" y="0.5" width="439" height="214" rx="14" fill="url(#cardBg)" stroke="#334155" stroke-opacity="0.7" />
-  <text x="490" y="42" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">Top Languages</text>
-  <rect x="490" y="52" width="54" height="3" rx="1.5" fill="url(#accent)" />
-  <rect x="490" y="80" width="380" height="12" rx="6" fill="#1e293b" />
+  <rect x="430.5" y="0.5" width="409" height="265" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-opacity="0.7" />
+  <text x="456" y="46" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="700">Top Languages</text>
+  <rect x="456" y="58" width="68" height="4" rx="2" fill="url(#accent)" />
+  <rect x="456" y="86" width="358" height="16" rx="8" fill="#1e293b" />
   <g clip-path="url(#barClip)">
     {''.join(bar_segments)}
   </g>
