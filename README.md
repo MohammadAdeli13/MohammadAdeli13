@@ -52,3 +52,15 @@ public class MohammadAdeli
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MohammadAdeli13&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
+
+---
+
+### 🐍 Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img alt="GitHub Contribution Snake" src="./assets/snake-dark.svg" width="100%" />
+  </picture>
+</p>
