@@ -46,9 +46,13 @@ public class MohammadAdeli
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohammadAdeli13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadAdeli13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="./stats.svg" alt="GitHub Stats" width="100%" />
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MohammadAdeli13&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MohammadAdeli13&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
