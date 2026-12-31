@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="rounded">
+      <rect width="900" height="230" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect width="900" height="230" fill="url(#bg)" />
+    <rect width="900" height="230" fill="url(#grid)" />
+
+    <circle cx="740" cy="115" r="170" fill="url(#glow1)" />
+    <circle cx="140" cy="210" r="140" fill="url(#glow2)" />
+
+    
+    <g transform="translate(745, 115)">
+      <circle r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite" />
+      </circle>
+
+      <ellipse rx="68" ry="24" fill="none" stroke="url(#accent)" stroke-opacity="0.65" stroke-width="1.5" transform="rotate(-28)" />
+      <ellipse rx="68" ry="24" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" transform="rotate(28)" />
+
+      <circle r="10" fill="url(#accent)" />
+      <circle r="18" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2">
+        <animate attributeName="r" values="16;22;16" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.6;0.15;0.6" dur="3s" repeatCount="indefinite" />
+      </circle>
+
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+        <circle cx="56" cy="0" r="4" fill="#38bdf8" />
+      </g>
+
+      <text x="0" y="96" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">|ψ⟩ = α|0⟩ + β|1⟩</text>
+    </g>
+
+    
+    <rect x="48" y="38" width="235" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="65" cy="51" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="78" y="55" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">dotnet run --mode=research</text>
+
+    
+    <text x="48" y="122" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.5">Mohammad Adeli</text>
+    <rect x="48" y="138" width="120" height="4" rx="2" fill="url(#accent)" />
+    <text x="48" y="172" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Software Engineer  •  .NET Backend &amp; Quantum Computing</text>
+    <text x="48" y="198" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">C# / .NET  ·  PostgreSQL  ·  React &amp; TypeScript  ·  Python / DRL</text>
+
+    
+    <rect x="0.5" y="0.5" width="899" height="229" rx="16" ry="16" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1" />
+  </g>
+</svg>
